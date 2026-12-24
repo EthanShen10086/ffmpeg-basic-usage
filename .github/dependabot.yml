@@ -1,0 +1,14 @@
+# 本仓库没有 package.json 或其它依赖清单，因此仅配置 github-actions 生态。
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Asia/Shanghai
+    open-pull-requests-limit: 3
+    groups:
+      github-actions:
+        patterns:
+          - "*"
