@@ -1,0 +1,13 @@
+# gitleaks 配置：沿用官方默认规则集
+title = "ffmpeg-basic-usage gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "依赖与生成的媒体输出目录"
+paths = [
+  '''(^|/)node_modules/''',
+  '''(^|/)output/''',
+  '''(^|/)out/''',
+]
